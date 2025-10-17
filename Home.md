@@ -27,7 +27,7 @@ SGR Deep Research is an open source, community-driven framework for automated re
 - [🚀 SGR: Future Development Plans](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Future-Development-Plans) - Roadmap
 
 **Papers**
-- [🧠 SGR vs Function Calling: When to Use Each Approach](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-vs-Function-Calling:-When-to-Use-Each-Approach) - When to use what
+- [🧠 SGR vs Function Calling: When to Use Each Approach](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-vs-Function-Calling_-When-to-Use-Each-Approach) - When to use what
 
 ## 🤝 Community
 
