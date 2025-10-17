@@ -16,7 +16,6 @@ SGR Deep Research is an open source, community-driven framework for automated re
 - [🚀 SGR: Quick Start](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Quick-Start) - Get up and running
 - [⚙️ SGR: Configuration](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Configuration) - Setup options
 - [📖 SGR: Summary table](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Summary-table) - Understanding agents
-- [🔍 SGR: Main project](https://github.com/vamplabAI/sgr-deep-research/wiki) - Code&Docs
 
 **Development**
 - [🔌 SGR: Description API](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Description-API) - Complete API docs
