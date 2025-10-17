@@ -32,7 +32,6 @@ SGR Deep Research is an open source, community-driven framework for automated re
 ## 🤝 Community
 
 - **Issues** → [GitHub Issues](https://github.com/vamplabAI/sgr-deep-research/issues)
-- **Chat** → [@sgr-community](https://t.me/sgr-community)
 - **Contribute** → [CONTRIBUTING.md](https://github.com/vamplabAI/sgr-deep-research/blob/main/CONTRIBUTING.md)
 
 ---
