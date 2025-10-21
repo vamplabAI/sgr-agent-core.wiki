@@ -1,15 +1,15 @@
-<details>
-<summary>🚀 <strong>Python OpenAI Client Examples</strong> - Complete integration guide with streaming & clarifications</summary>
+
+## 🚀 <strong>Python OpenAI Client Examples</strong> - Complete integration guide with streaming & clarifications</summary>
 
 Simple Python examples for using OpenAI client with SGR Deep Research system.
 
-## 🧑‍💻 Prerequisites
+### Prerequisites
 
 ```bash
 pip install openai
 ```
 
-## 🧑‍💻 Example 1: Basic Research Request
+### Example 1: Basic Research Request
 
 Simple research query without clarifications.
 
@@ -36,7 +36,7 @@ for chunk in response:
         print(chunk.choices[0].delta.content, end="")
 ```
 
-## 🧑‍💻 Example 2: Research with Clarification Support
+### Example 2: Research with Clarification Support
 
 Handle agent clarification requests and continue conversation.
 
@@ -102,7 +102,7 @@ if clarification_questions and agent_id:
 print("\n\nResearch completed!")
 ```
 
-## 🧑‍💻 Usage Notes
+#### Usage Notes
 
 - Replace `localhost:8010` with your server URL
 - The `api_key` can be any string for local server
@@ -110,16 +110,13 @@ print("\n\nResearch completed!")
 - Clarification questions are sent via `tool_calls` with function name `clarification`
 - Use the agent ID as model name to continue conversation
 
-</details>
-
 ______________________________________________________________________
 
-<details>
-<summary>⚡ <strong>cURL API Examples</strong> - Direct HTTP requests with agent interruption & clarification flow</summary>
+## <summary>⚡ <strong>cURL API Examples</strong> - Direct HTTP requests with agent interruption & clarification flow</summary>
 
 The system provides a fully OpenAI-compatible API with advanced agent interruption and clarification capabilities.
 
-### 🧑‍💻 Basic Research Request
+### Basic Research Request
 
 ```bash
 curl -X POST "http://localhost:8010/v1/chat/completions" \
@@ -133,11 +130,11 @@ curl -X POST "http://localhost:8010/v1/chat/completions" \
   }'
 ```
 
-### 🧑‍💻 Agent Interruption & Clarification Flow
+### Agent Interruption & Clarification Flow
 
 When the agent needs clarification, it returns a unique agent ID in the streaming response model field. You can then continue the conversation using this agent ID.
 
-#### 🧑‍💻 Step 1: Initial Request
+#### Step 1: Initial Request
 
 ```bash
 curl -X POST "http://localhost:8010/v1/chat/completions" \
@@ -151,7 +148,7 @@ curl -X POST "http://localhost:8010/v1/chat/completions" \
   }'
 ```
 
-#### 🧑‍💻 Step 2: Agent Requests Clarification
+#### Step 2: Agent Requests Clarification
 
 The streaming response includes the agent ID in the model field:
 
@@ -171,7 +168,7 @@ The streaming response includes the agent ID in the model field:
 }
 ```
 
-#### 🧑‍💻 Step 3: Continue with Agent ID
+#### Step 3: Continue with Agent ID
 
 ```bash
 curl -X POST "http://localhost:8010/v1/chat/completions" \
@@ -185,7 +182,7 @@ curl -X POST "http://localhost:8010/v1/chat/completions" \
   }'
 ```
 
-### 🧑‍💻 Agent Management
+### Agent Management
 
 ```bash
 # Get all active agents
@@ -202,5 +199,3 @@ curl -X POST "http://localhost:8010/agents/{agent_id}/provide_clarification" \
     "stream": true
   }'
 ```
-
-</details>

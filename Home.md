@@ -7,26 +7,24 @@ SGR Deep Research is an open source, community-driven framework for automated re
 ## 🚀 Quick Start
 
 **New to SGR?** → [🚀 SGR: Quick Start](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Quick-Start)  
-**Need to configure?** → [⚙️ SGR: Configuration](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Configuration)  
 **Want to see it in action?** → [👀 SGR: Demonstration](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Demonstration)
 
 ## 📚 Documentation
 
 **Getting Started**
-- [🚀 SGR: Quick Start](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Quick-Start) - Get up and running
-- [⚙️ SGR: Configuration](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Configuration) - Setup options
-- [📖 SGR: Summary table](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Summary-table) - Understanding agents
+- [SGR: Quick Start](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Quick-Start) - Get up and running
+- [SGR: Summary table](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Summary-table) - Understanding agents
 
 **Development**
-- [🔌 SGR: Description API](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Description-API) - Complete API docs
-- [📚 SGR: Integration & Examples](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Integration-&-Examples) - Code examples
-- [📊 SGR: Agent's Workflow](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Agent's-Workflow) - How agents work
+- [SGR: Description API](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Description-API) - Complete API docs
+- [SGR: Integration & Examples](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Integration-&-Examples) - Code examples
+- [SGR: Agent's Workflow](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Agent's-Workflow) - How agents work
 
 **Advanced**
-- [🚀 SGR: Future Development Plans](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Future-Development-Plans) - Roadmap
+- [SGR: Future Development Plans](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Future-Development-Plans) - Roadmap
 
 **Papers**
-- [🧠 SGR vs Function Calling: When to Use Each Approach](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-vs-Function-Calling_-When-to-Use-Each-Approach) - When to use what
+- [SGR vs Function Calling: When to Use Each Approach](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-vs-Function-Calling_-When-to-Use-Each-Approach) - When to use what
 
 ## 🤝 Community
 
