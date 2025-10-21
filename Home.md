@@ -12,19 +12,21 @@ SGR Deep Research is an open source, community-driven framework for automated re
 ## 📚 Documentation
 
 **Getting Started**
-- [SGR: Quick Start](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Quick-Start) - Get up and running
-- [SGR: Summary table](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Summary-table) - Understanding agents
+- [Quick Start](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Quick-Start) - Get up and running
+- [Summary table](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Summary-table) - Understanding agents
+- [Benchmark SimpleQA](https://github.com/vamplabAI/sgr-deep-research/blob/main/benchmark/simpleqa_benchmark_results.md) - Description about result benchmark
 
 **Development**
-- [SGR: Description API](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Description-API) - Complete API docs
-- [SGR: Integration & Examples](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Integration-&-Examples) - Code examples
-- [SGR: Agent's Workflow](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Agent's-Workflow) - How agents work
+- [Description API](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Description-API) - Complete API docs
+- [Integration & Examples](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Integration-&-Examples) - Code examples
+- [Agent's Workflow](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Agent's-Workflow) - How agents work
 
 **Advanced**
-- [SGR: Future Development Plans](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Future-Development-Plans) - Roadmap
+- [Future Development Plans](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-Future-Development-Plans) - Roadmap
 
 **Papers**
 - [SGR vs Function Calling: When to Use Each Approach](https://github.com/vamplabAI/sgr-deep-research/wiki/SGR-vs-Function-Calling_-When-to-Use-Each-Approach) - When to use what
+
 
 ## 🤝 Community
 
