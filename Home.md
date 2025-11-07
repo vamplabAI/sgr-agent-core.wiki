@@ -1,8 +1,8 @@
-## 📄 SGR Deep Research
+## 📄 sgr-agent-core
 
 > **Production-ready Schema-Guided Reasoning for automated research**
 
-SGR Deep Research is an open source, community-driven framework for automated research using Schema-Guided Reasoning (SGR). Unlike traditional AI agents that struggle with decision-making, SGR forces structured reasoning, making it reliable even with smaller language models.
+sgr-agent-core is an open source, community-driven framework for automated research using Schema-Guided Reasoning (SGR). Unlike traditional AI agents that struggle with decision-making, SGR forces structured reasoning, making it reliable even with smaller language models.
 
 ## 🚀 Quick Start
 

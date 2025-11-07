@@ -1,5 +1,5 @@
 
-SGR Deep Research provides a comprehensive REST API that is fully compatible with OpenAI's API format, making it easy to integrate with existing applications.
+sgr-agent-core provides a comprehensive REST API that is fully compatible with OpenAI's API format, making it easy to integrate with existing applications.
 
 ## 🔍 Base URL
 ```
@@ -22,7 +22,7 @@ Check if the API is running and healthy.
 ```json
 {
   "status": "healthy",
-  "service": "SGR Deep Research API"
+  "service": "sgr-agent-core API"
 }
 ```
 

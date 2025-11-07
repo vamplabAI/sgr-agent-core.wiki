@@ -1,7 +1,7 @@
 
 ## 🚀 <strong>Python OpenAI Client Examples</strong> - Complete integration guide with streaming & clarifications</summary>
 
-Simple Python examples for using OpenAI client with SGR Deep Research system.
+Simple Python examples for using OpenAI client with sgr-agent-core system.
 
 ### Prerequisites
 
