@@ -10,7 +10,7 @@ sequenceDiagram
     participant LLM as LLM
     participant Tools as Research Tools
 
-    Note over Client, Tools: sgr-agent-core - Agent Workflow
+    Note over Client, Tools: SGR Agent Core - Agent Workflow
 
     Client->>API: POST /v1/chat/completions<br/>{"model": "sgr_agent", "messages": [...]}
 

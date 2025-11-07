@@ -1,8 +1,8 @@
-## 📄 sgr-agent-core
+## 📄 SGR Agent Core
 
 > **Production-ready Schema-Guided Reasoning for automated research**
 
-sgr-agent-core is an open source, community-driven framework for automated research using Schema-Guided Reasoning (SGR). Unlike traditional AI agents that struggle with decision-making, SGR forces structured reasoning, making it reliable even with smaller language models.
+SGR Agent Core is an open source, community-driven framework for automated research using Schema-Guided Reasoning (SGR). Unlike traditional AI agents that struggle with decision-making, SGR forces structured reasoning, making it reliable even with smaller language models.
 
 ## 🚀 Quick Start
 

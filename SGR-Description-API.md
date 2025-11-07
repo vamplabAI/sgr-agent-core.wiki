@@ -1,5 +1,5 @@
 
-sgr-agent-core provides a comprehensive REST API that is fully compatible with OpenAI's API format, making it easy to integrate with existing applications.
+SGR Agent Core provides a comprehensive REST API that is fully compatible with OpenAI's API format, making it easy to integrate with existing applications.
 
 ## 🔍 Base URL
 ```
