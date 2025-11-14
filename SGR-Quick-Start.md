@@ -1,4 +1,4 @@
-## Setup Configuration File
+## Setup Configuration Files
 
 1. **Create config.yaml from the template:**
 
@@ -82,6 +82,7 @@ npm run dev
 VITE_API_BASE_URL=http://localhost:8010 npm run dev
 
 **Note:** In development mode, Vite automatically proxies API requests (`/health`, `/agents`, `/v1/*`) to the backend, so you typically don't need to set `VITE_API_BASE_URL` unless your backend is running on a different host/port.
+```
 
 ## Docker Deployment
 
