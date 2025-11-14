@@ -1,6 +1,27 @@
-## 💢 Prerequisites
+## Setup Configuration File
 
-First, install UV (modern Python package manager):
+1. **Create config.yaml from the template:**
+
+```bash
+cp config.yaml.example config.yaml
+```
+
+> Alternatively, you can use environment variables from .env.example
+
+2. **Configure API keys and other settings**
+
+3. (optional) **Fill in your own agents definitions:**
+```bash
+touch agents.yaml
+# Add in this file your agents definitions based on config.yaml and agents.yaml.example
+```
+## Local Development
+
+### Prerequisites
+
+#### Install UV (for Backend)
+
+UV is required for managing Python dependencies and running the backend.
 
 ```bash
 # Install UV
@@ -8,96 +29,82 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # or on Windows:
 # powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
-## 🔧 Setup Configuration File
 
-1. **Create config.yaml from template:**
+#### Install Node.js and npm (for Frontend)
 
-```bash
-cp config.yaml.example config.yaml
-```
-
-2. **Configure API keys:**
-
-```yaml
-# SGR Research Agent - Configuration Template
-# Production-ready configuration for Schema-Guided Reasoning
-# Copy this file to config.yaml and fill in your API keys
-
-# OpenAI API Configuration
-openai:
-  api_key: "your-openai-api-key-here"  # Required: Your OpenAI API key
-  base_url: ""                         # Optional: Alternative URL (e.g., for proxy LiteLLM/vLLM)
-  model: "gpt-4o-mini"                 # Model to use
-  max_tokens: 8000                     # Maximum number of tokens
-  temperature: 0.4                     # Generation temperature (0.0-1.0)
-  proxy: ""                            # Example: "socks5://127.0.0.1:1081" or "http://127.0.0.1:8080" or leave empty for no proxy
-
-# Tavily Search Configuration
-tavily:
-  api_key: "your-tavily-api-key-here"  # Required: Your Tavily API key
-  api_base_url: "https://api.tavily.com"  # Tavily API base URL
-
-# Search Settings
-search:
-  max_results: 10                      # Maximum number of search results
-
-# Scraping Settings
-scraping:
-  enabled: false                       # Enable full text scraping of found pages
-  max_pages: 5                         # Maximum pages to scrape per search
-  content_limit: 1500                  # Character limit for full content per source
-
-# Execution Settings
-execution:
-  max_steps: 6                         # Maximum number of execution steps
-  reports_dir: "reports"               # Directory for saving reports
-  logs_dir: "logs"                     # Directory for saving reports
-
-# Prompts Settings
-prompts:
-  prompts_dir: "prompts"               # Directory with prompts
-  tool_function_prompt_file: "tool_function_prompt.txt"  # Tool function prompt file
-  system_prompt_file: "system_prompt.txt"  # System prompt file
-```
-
-## 🖥️ Server Configuration
+Node.js and npm are required for running the frontend development server.
 
 ```bash
-# Custom host and port
-python sgr_deep_research --host 127.0.0.1 --port 8080
+# Check if Node.js is installed
+node --version
+npm --version
+
+# If not installed, download from https://nodejs.org/
+# Or use a version manager like nvm:
+# nvm install 22
+# nvm use 22
 ```
 
+**Requirements:**
+- Node.js: `^20.19.0 || >=22.12.0` (see `package.json` engines field)
 
-## 💢 Local Development
+### Backend Run
 
 ```bash
-# 1. Setup configuration
-cp config.yaml.example config.yaml
-# Edit config.yaml with your API keys
-
-# 2. Change to src directory and install dependencies
+# 1. Install dependencies
 uv sync
 
-# 3. Run the server
+# 2. Run the server with default settings
 uv run python sgr_deep_research
+
+# Or with custom options:
+uv run python sgr_deep_research \
+  --host 127.0.0.1 \
+  --port 8010 \
+  --config-file config.yaml \
+  --agents-file agents.yaml \
+  --logging-file logging_config.yaml
 ```
 
-## 💢 Docker Deployment
+### Frontend Run
 
 ```bash
-# 1. Setup configuration
-cp config.yaml.example config.yaml
-# Edit config.yaml with your API keys
+# 1. Navigate to frontend directory
+cd sgr-deep-research-frontend
 
-# 2. Go to the services folder
+# 2. Install dependencies
+npm install
+
+# 3. Run the development server with default settings
+npm run dev
+
+# Or with custom backend URL:
+VITE_API_BASE_URL=http://localhost:8010 npm run dev
+
+**Note:** In development mode, Vite automatically proxies API requests (`/health`, `/agents`, `/v1/*`) to the backend, so you typically don't need to set `VITE_API_BASE_URL` unless your backend is running on a different host/port.
+
+## Docker Deployment
+
+### Environment Variables
+
+Before deploying, you can configure the following environment variables (optional):
+- `VITE_API_BASE_URL` - Base URL for the backend API (default: `http://localhost:8010`)
+- `VITE_APP_ENV` - Application environment (default: `production`)
+- `FRONTEND_PORT` - Port for the frontend service (default: `5173`)
+- `BACKEND_PORT` - Port for the backend service (default: `8010`)
+
+### Deployment Steps
+
+```bash
+# 1. Go to the services folder
 cd services
 
-# 3. Building docker images
+# 2. Building docker images
 docker-compose build
 
-# 4. Deploy with Docker Compose
+# 3. Deploy with Docker Compose
 docker-compose up -d
 
-# 3. Check health
+# 4. Check health
 curl http://localhost:8010/health
 ```
