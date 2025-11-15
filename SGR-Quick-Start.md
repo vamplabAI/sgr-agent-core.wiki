@@ -10,10 +10,10 @@ cp config.yaml.example config.yaml
 
 2. **Configure API keys and other settings**
 
-3. (optional) **Fill in your own agents definitions:**
+3. **Fill in your own agents definitions:**
 ```bash
 touch agents.yaml
-# Add in this file your agents definitions based on config.yaml and agents.yaml.example
+# (optional)  Add in this file your agents definitions based on config.yaml and agents.yaml.example
 ```
 ## Local Development
 
