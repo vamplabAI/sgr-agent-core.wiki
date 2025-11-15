@@ -84,6 +84,16 @@ VITE_API_BASE_URL=http://localhost:8010 npm run dev
 **Note:** In development mode, Vite automatically proxies API requests (`/health`, `/agents`, `/v1/*`) to the backend, so you typically don't need to set `VITE_API_BASE_URL` unless your backend is running on a different host/port.
 ```
 
+### Access URLs (Local Development)
+
+After starting both backend and frontend, you can access:
+
+- **Frontend:** http://localhost:5173
+- **Backend API:** http://localhost:8010
+  - Health check: http://localhost:8010/health
+  - Agents endpoint: http://localhost:8010/agents
+  - API endpoints: http://localhost:8010/v1/*
+
 ## Docker Deployment
 
 ### Environment Variables
@@ -105,7 +115,15 @@ docker-compose build
 
 # 3. Deploy with Docker Compose
 docker-compose up -d
-
-# 4. Check health
-curl http://localhost:8010/health
 ```
+
+### Access URLs (Docker Deployment)
+
+After deployment, you can access:
+
+- **Frontend:** http://localhost:5173 (or custom `FRONTEND_PORT`)
+- **Backend API:** http://localhost:8010 (or custom `BACKEND_PORT`)
+  - Health check: http://localhost:8010/health
+  - Agents endpoint: http://localhost:8010/agents
+  - API endpoints: http://localhost:8010/v1/*
+
