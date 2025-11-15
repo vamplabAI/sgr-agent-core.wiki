@@ -1,6 +1,6 @@
 ## 🌏 Web Interface Video
 
-https://github.com/user-attachments/assets/9e1c46c0-0c13-45dd-8b35-a3198f946451
+https://github.com/user-attachments/assets/aa85b4d9-b2cb-454c-97d0-ad1443ac9a59
 
 ## 🌎 Terminal CLI Video
 
